@@ -1,6 +1,6 @@
 cask "vitrine" do
-  version "0.4.1"
-  sha256 "a36e8b15dd9dbbbd385abb62c4fb1051c499ab459ee4c8f79ad5b152a9a7fdb7"
+  version "0.4.2"
+  sha256 "80e58f363cfa42643b3166be26ac46071ce628d1a3c0726937eb88881467e7d3"
 
   url "https://github.com/cioufong/vitrine/releases/download/v#{version}/Vitrine-#{version}.zip"
   name "Vitrine"
