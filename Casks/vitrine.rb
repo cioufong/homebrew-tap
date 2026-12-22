@@ -27,8 +27,10 @@ cask "vitrine" do
   ]
 
   caveats <<~EOS
-    Vitrine is not notarized yet, so macOS blocks its first launch. Open it once, then
-    click Open Anyway in System Settings > Privacy & Security.
+    Vitrine is not notarized yet, so macOS blocks its first launch, and that of
+    vitrinectl. Open the app once, then click Open Anyway in System Settings >
+    Privacy & Security. To allow both from Terminal instead:
+      xattr -dr com.apple.quarantine #{appdir}/Vitrine.app
 
     Windows and x86_64 guests, 3D and VM imports also need:
       brew install qemu swtpm
